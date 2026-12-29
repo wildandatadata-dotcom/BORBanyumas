@@ -15,20 +15,20 @@ HEADERS = {
 
 KELAS_LIST = ["VIP / VVIP", "Kelas 1", "Kelas 2", "Kelas 3", "Intensif", "Isolasi", "Lainnya"]
 
-def klasifikasi_kelas(nama_ruang: str) -> str:
-    teks = nama_ruang.upper()
-    if any(k in teks for k in ["ICU", "NICU", "PICU", "HCU", "ICCU", "INTENSIF", "PERINA"]):
+def klasifikasi_kelas(teks_ruang: str) -> str:
+    teks = teks_ruang.upper()
+    if any(k in teks for k in ["ICU", "NICU", "PICU", "HCU", "ICCU", "CVCU", "INTENSIF", "PERINA", "PERINATOLOGI"]):
         return "Intensif"
-    if any(k in teks for k in ["ISOLASI", "ISO"]):
+    if any(k in teks for k in ["ISOLASI", "ISO ", "TEKANAN NEGATIF"]):
         return "Isolasi"
-    if any(k in teks for k in ["VVIP", "VIP", "SUITE", "PRESIDENT", "UTAMA", "EXECUTIVE"]):
+    if any(k in teks for k in ["VVIP", "VIP", "SUITE", "PRESIDENT", "UTAMA", "EXECUTIVE", "EKSEKUTIF", "PAVILIUN"]):
         return "VIP / VVIP"
-    if re.search(r"(KELAS|KLS)\s*(I\b|1\b)", teks):
-        return "Kelas 1"
-    if re.search(r"(KELAS|KLS)\s*(II\b|2\b)", teks):
-        return "Kelas 2"
-    if re.search(r"(KELAS|KLS)\s*(III\b|3\b)", teks):
+    if re.search(r"(KELAS|KLS|KL)\s*\.?\s*(III\b|3\b)", teks):
         return "Kelas 3"
+    if re.search(r"(KELAS|KLS|KL)\s*\.?\s*(II\b|2\b)", teks):
+        return "Kelas 2"
+    if re.search(r"(KELAS|KLS|KL)\s*\.?\s*(I\b|1\b)", teks):
+        return "Kelas 1"
     return "Lainnya"
 
 def ambil_daftar_rs() -> dict:
@@ -80,9 +80,6 @@ def main():
                 if "Tempat Tidur" not in teks_card and "Kosong" not in teks_card:
                     continue
 
-                judul_tag = card.find(["h5", "h6", "strong", "b"])
-                nama_ruang = judul_tag.get_text(strip=True) if judul_tag else "Lainnya"
-
                 match_tt = re.search(r"Tempat Tidur\s*[:\-]?\s*(\d+)", teks_card, re.I)
                 match_kosong = re.search(r"Kosong\s*[:\-]?\s*(\d+)", teks_card, re.I)
 
@@ -91,7 +88,8 @@ def main():
                     kosong = int(match_kosong.group(1))
                     terisi = max(tt - kosong, 0)
 
-                    kelas = klasifikasi_kelas(nama_ruang)
+                    # Deteksi kelas langsung dari seluruh teks kotak ruangan
+                    kelas = klasifikasi_kelas(teks_card)
                     per_kelas[kelas] += terisi
                     total_tt += tt
                     total_terisi += terisi
@@ -110,7 +108,6 @@ def main():
         except Exception as e:
             print(f"Lewati {nama_rs}: {e}")
 
-    # Hanya timpa data.json jika ada data valid
     if not hasil_rs:
         print("Tidak ada data TT yang berhasil diambil. Data lama dipertahankan.")
         return
