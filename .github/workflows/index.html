@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligence Dashboard — BOR RS Banyumas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+      <div>
+        <h1 class="text-2xl font-bold text-slate-900">🏥 Dashboard Okupansi & Pasien RS Banyumas</h1>
+        <p class="text-sm text-slate-500 mt-1">Sumber: SIRANAP Kemenkes RI · Estimasi Pasien = Total TT − TT Kosong</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="updatedBadge" class="text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1.5 rounded-full">
+          Memuat data...
+        </span>
+      </div>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+      <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Total Kapasitas TT</div>
+        <div id="kpiTT" class="text-3xl font-bold text-slate-900 mt-1">-</div>
+      </div>
+      <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Estimasi Pasien Ranap</div>
+        <div id="kpiPasien" class="text-3xl font-bold text-blue-600 mt-1">-</div>
+      </div>
+      <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Rata-rata BOR Area</div>
+        <div id="kpiBor" class="text-3xl font-bold text-emerald-600 mt-1">-</div>
+      </div>
+    </div>
+
+    <!-- Search & Table -->
+    <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+      <div class="p-4 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <h2 class="font-semibold text-slate-800">Jumlah Pasien Terisi per Kelas</h2>
+        <input id="searchInput" type="text" placeholder="Cari nama rumah sakit..."
+          class="text-sm px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-full sm:w-64" />
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-slate-50 text-slate-600 text-xs uppercase border-b border-slate-200">
+            <tr id="tableHead"></tr>
+          </thead>
+          <tbody id="tableBody" class="divide-y divide-slate-100">
+            <tr><td class="p-6 text-center text-slate-400">Menunggu data dari bot GitHub Actions...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let allHospitals = [];
+    let kelasList = [];
+
+    function renderTable(list) {
+      const thead = document.getElementById("tableHead");
+      const tbody = document.getElementById("tableBody");
+
+      thead.innerHTML = `
+        <th class="px-4 py-3">Rumah Sakit</th>
+        ${kelasList.map(k => `<th class="px-3 py-3 text-right">${k}</th>`).join("")}
+        <th class="px-4 py-3 text-right font-bold">Total Pasien</th>
+        <th class="px-4 py-3 text-right">BOR</th>
+      `;
+
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="${kelasList.length + 3}" class="p-6 text-center text-slate-400">Tidak ada rumah sakit yang cocok.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = list.map(rs => {
+        const borColor = rs.bor >= 80 ? "bg-rose-100 text-rose-700" : rs.bor >= 60 ? "bg-amber-100 text-amber-700" : "bg-emerald-100 text-emerald-700";
+        return `
+          <tr class="hover:bg-slate-50 transition">
+            <td class="px-4 py-3 font-medium text-slate-900">${rs.nama_rs}</td>
+            ${kelasList.map(k => `<td class="px-3 py-3 text-right text-slate-600">${rs.per_kelas[k] || 0}</td>`).join("")}
+            <td class="px-4 py-3 text-right font-bold text-slate-900">${rs.total_terisi} <span class="text-xs font-normal text-slate-400">/ ${rs.total_tt}</span></td>
+            <td class="px-4 py-3 text-right">
+              <span class="px-2 py-1 rounded-md text-xs font-semibold ${borColor}">${rs.bor}%</span>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("data.json belum terbentuk");
+        const data = await res.json();
+
+        allHospitals = data.hospitals || [];
+        kelasList = data.kelas_list || [];
+
+        const totalTT = allHospitals.reduce((s, r) => s + r.total_tt, 0);
+        const totalPasien = allHospitals.reduce((s, r) => s + r.total_terisi, 0);
+        const avgBor = totalTT > 0 ? ((totalPasien / totalTT) * 100).toFixed(1) : "0.0";
+
+        document.getElementById("updatedBadge").textContent = `Update: ${data.updated_at}`;
+        document.getElementById("kpiTT").textContent = totalTT.toLocaleString("id-ID");
+        document.getElementById("kpiPasien").textContent = totalPasien.toLocaleString("id-ID");
+        document.getElementById("kpiBor").textContent = `${avgBor}%`;
+
+        renderTable(allHospitals);
+      } catch (err) {
+        document.getElementById("updatedBadge").textContent = "Menunggu update pertama";
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      const q = e.target.value.toLowerCase();
+      renderTable(allHospitals.filter(r => r.nama_rs.toLowerCase().includes(q)));
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
