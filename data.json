@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 05:58 WIB",
+  "updated_at": "30 Dec 2026, 10:17 WIB",
   "kelas_list": [
     "VIP / VVIP",
     "Kelas 1",
@@ -10,6 +10,70 @@
     "Lainnya"
   ],
   "hospitals": [
+    {
+      "kode_rs": "3302015",
+      "nama_rs": "RS umum Daerah Banyumas",
+      "total_tt": 371,
+      "total_terisi": 225,
+      "bor": 60.6,
+      "per_kelas": {
+        "VIP / VVIP": 6,
+        "Kelas 1": 15,
+        "Kelas 2": 28,
+        "Kelas 3": 129,
+        "Intensif": 36,
+        "Isolasi": 11,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302132",
+      "nama_rs": "RS Umum Islam Purwokerto",
+      "total_tt": 111,
+      "total_terisi": 54,
+      "bor": 48.6,
+      "per_kelas": {
+        "VIP / VVIP": 0,
+        "Kelas 1": 8,
+        "Kelas 2": 11,
+        "Kelas 3": 30,
+        "Intensif": 1,
+        "Isolasi": 3,
+        "Lainnya": 1
+      }
+    },
+    {
+      "kode_rs": "3302227",
+      "nama_rs": "RS Umum Medika Lestari Banyumas",
+      "total_tt": 70,
+      "total_terisi": 45,
+      "bor": 64.3,
+      "per_kelas": {
+        "VIP / VVIP": 3,
+        "Kelas 1": 2,
+        "Kelas 2": 9,
+        "Kelas 3": 26,
+        "Intensif": 2,
+        "Isolasi": 3,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302041",
+      "nama_rs": "RS Umum ST. Elisabeth Purwokerto",
+      "total_tt": 108,
+      "total_terisi": 44,
+      "bor": 40.7,
+      "per_kelas": {
+        "VIP / VVIP": 6,
+        "Kelas 1": 10,
+        "Kelas 2": 9,
+        "Kelas 3": 15,
+        "Intensif": 0,
+        "Isolasi": 4,
+        "Lainnya": 0
+      }
+    },
     {
       "kode_rs": "3302165",
       "nama_rs": "RS Umum Ananda Purwokerto",
@@ -33,11 +97,11 @@
       "total_terisi": 7,
       "bor": 18.4,
       "per_kelas": {
-        "VIP / VVIP": 2,
+        "VIP / VVIP": 3,
         "Kelas 1": 0,
         "Kelas 2": 0,
         "Kelas 3": 0,
-        "Intensif": 3,
+        "Intensif": 2,
         "Isolasi": 2,
         "Lainnya": 0
       }
