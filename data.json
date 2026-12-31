@@ -1,5 +1,5 @@
 {
-  "updated_at": "31 Dec 2026, 01:37 WIB",
+  "updated_at": "31 Dec 2026, 07:15 WIB",
   "kelas_list": [
     "VIP / VVIP",
     "Kelas 1",
@@ -10,6 +10,38 @@
     "Lainnya"
   ],
   "hospitals": [
+    {
+      "kode_rs": "3302015",
+      "nama_rs": "RS umum Daerah Banyumas",
+      "total_tt": 371,
+      "total_terisi": 216,
+      "bor": 58.2,
+      "per_kelas": {
+        "VIP / VVIP": 6,
+        "Kelas 1": 16,
+        "Kelas 2": 27,
+        "Kelas 3": 118,
+        "Intensif": 33,
+        "Isolasi": 16,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302227",
+      "nama_rs": "RS Umum Medika Lestari Banyumas",
+      "total_tt": 70,
+      "total_terisi": 39,
+      "bor": 55.7,
+      "per_kelas": {
+        "VIP / VVIP": 2,
+        "Kelas 1": 5,
+        "Kelas 2": 7,
+        "Kelas 3": 22,
+        "Intensif": 1,
+        "Isolasi": 2,
+        "Lainnya": 0
+      }
+    },
     {
       "kode_rs": "3302121",
       "nama_rs": "RS Umum PKU Muhammadiyah Amanah Sumpiuh",
