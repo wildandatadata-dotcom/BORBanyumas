@@ -1,5 +1,5 @@
 {
-  "updated_at": "31 Dec 2026, 14:01 WIB",
+  "updated_at": "31 Dec 2026, 22:10 WIB",
   "kelas_list": [
     "VIP / VVIP",
     "Kelas 1",
@@ -14,15 +14,15 @@
       "kode_rs": "3302026",
       "nama_rs": "RS Umum Daerah Prof Dr. Margono Soekarjo",
       "total_tt": 891,
-      "total_terisi": 635,
-      "bor": 71.3,
+      "total_terisi": 660,
+      "bor": 74.1,
       "per_kelas": {
-        "VIP / VVIP": 45,
-        "Kelas 1": 70,
-        "Kelas 2": 68,
-        "Kelas 3": 337,
-        "Intensif": 92,
-        "Isolasi": 23,
+        "VIP / VVIP": 51,
+        "Kelas 1": 77,
+        "Kelas 2": 78,
+        "Kelas 3": 354,
+        "Intensif": 78,
+        "Isolasi": 22,
         "Lainnya": 0
       }
     },
@@ -33,12 +33,12 @@
       "total_terisi": 178,
       "bor": 48.0,
       "per_kelas": {
-        "VIP / VVIP": 5,
+        "VIP / VVIP": 4,
         "Kelas 1": 10,
-        "Kelas 2": 21,
-        "Kelas 3": 102,
-        "Intensif": 27,
-        "Isolasi": 13,
+        "Kelas 2": 23,
+        "Kelas 3": 103,
+        "Intensif": 26,
+        "Isolasi": 12,
         "Lainnya": 0
       }
     },
@@ -78,13 +78,13 @@
       "kode_rs": "3302132",
       "nama_rs": "RS Umum Islam Purwokerto",
       "total_tt": 105,
-      "total_terisi": 50,
-      "bor": 47.6,
+      "total_terisi": 44,
+      "bor": 41.9,
       "per_kelas": {
         "VIP / VVIP": 0,
-        "Kelas 1": 6,
+        "Kelas 1": 3,
         "Kelas 2": 8,
-        "Kelas 3": 33,
+        "Kelas 3": 30,
         "Intensif": 0,
         "Isolasi": 2,
         "Lainnya": 1
@@ -94,14 +94,14 @@
       "kode_rs": "3302227",
       "nama_rs": "RS Umum Medika Lestari Banyumas",
       "total_tt": 70,
-      "total_terisi": 41,
-      "bor": 58.6,
+      "total_terisi": 44,
+      "bor": 62.9,
       "per_kelas": {
-        "VIP / VVIP": 2,
-        "Kelas 1": 5,
+        "VIP / VVIP": 1,
+        "Kelas 1": 4,
         "Kelas 2": 7,
-        "Kelas 3": 24,
-        "Intensif": 1,
+        "Kelas 3": 28,
+        "Intensif": 2,
         "Isolasi": 2,
         "Lainnya": 0
       }
@@ -123,18 +123,34 @@
       }
     },
     {
+      "kode_rs": "3302052",
+      "nama_rs": "RS Khusus Orthopaedi Purwokerto",
+      "total_tt": 38,
+      "total_terisi": 29,
+      "bor": 76.3,
+      "per_kelas": {
+        "VIP / VVIP": 2,
+        "Kelas 1": 4,
+        "Kelas 2": 5,
+        "Kelas 3": 14,
+        "Intensif": 0,
+        "Isolasi": 4,
+        "Lainnya": 0
+      }
+    },
+    {
       "kode_rs": "3302041",
       "nama_rs": "RS Umum ST. Elisabeth Purwokerto",
-      "total_tt": 108,
-      "total_terisi": 34,
-      "bor": 31.5,
+      "total_tt": 106,
+      "total_terisi": 27,
+      "bor": 25.5,
       "per_kelas": {
-        "VIP / VVIP": 5,
-        "Kelas 1": 4,
-        "Kelas 2": 9,
-        "Kelas 3": 13,
+        "VIP / VVIP": 3,
+        "Kelas 1": 3,
+        "Kelas 2": 8,
+        "Kelas 3": 11,
         "Intensif": 0,
-        "Isolasi": 3,
+        "Isolasi": 2,
         "Lainnya": 0
       }
     },
@@ -165,8 +181,8 @@
         "Kelas 1": 0,
         "Kelas 2": 0,
         "Kelas 3": 0,
-        "Intensif": 2,
-        "Isolasi": 2,
+        "Intensif": 3,
+        "Isolasi": 1,
         "Lainnya": 0
       }
     },
