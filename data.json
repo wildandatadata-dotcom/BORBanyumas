@@ -1,5 +1,5 @@
 {
-  "updated_at": "31 Dec 2026, 07:15 WIB",
+  "updated_at": "31 Dec 2026, 14:01 WIB",
   "kelas_list": [
     "VIP / VVIP",
     "Kelas 1",
@@ -11,34 +11,146 @@
   ],
   "hospitals": [
     {
+      "kode_rs": "3302026",
+      "nama_rs": "RS Umum Daerah Prof Dr. Margono Soekarjo",
+      "total_tt": 891,
+      "total_terisi": 635,
+      "bor": 71.3,
+      "per_kelas": {
+        "VIP / VVIP": 45,
+        "Kelas 1": 70,
+        "Kelas 2": 68,
+        "Kelas 3": 337,
+        "Intensif": 92,
+        "Isolasi": 23,
+        "Lainnya": 0
+      }
+    },
+    {
       "kode_rs": "3302015",
       "nama_rs": "RS umum Daerah Banyumas",
       "total_tt": 371,
-      "total_terisi": 216,
-      "bor": 58.2,
+      "total_terisi": 178,
+      "bor": 48.0,
       "per_kelas": {
-        "VIP / VVIP": 6,
-        "Kelas 1": 16,
-        "Kelas 2": 27,
-        "Kelas 3": 118,
-        "Intensif": 33,
-        "Isolasi": 16,
+        "VIP / VVIP": 5,
+        "Kelas 1": 10,
+        "Kelas 2": 21,
+        "Kelas 3": 102,
+        "Intensif": 27,
+        "Isolasi": 13,
         "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302191",
+      "nama_rs": "RS Umum Daerah Ajibarang",
+      "total_tt": 198,
+      "total_terisi": 127,
+      "bor": 64.1,
+      "per_kelas": {
+        "VIP / VVIP": 0,
+        "Kelas 1": 14,
+        "Kelas 2": 9,
+        "Kelas 3": 84,
+        "Intensif": 18,
+        "Isolasi": 0,
+        "Lainnya": 2
+      }
+    },
+    {
+      "kode_rs": "3302229",
+      "nama_rs": "RS Umum Dadi Keluarga",
+      "total_tt": 143,
+      "total_terisi": 81,
+      "bor": 56.6,
+      "per_kelas": {
+        "VIP / VVIP": 7,
+        "Kelas 1": 18,
+        "Kelas 2": 12,
+        "Kelas 3": 36,
+        "Intensif": 8,
+        "Isolasi": 0,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302132",
+      "nama_rs": "RS Umum Islam Purwokerto",
+      "total_tt": 105,
+      "total_terisi": 50,
+      "bor": 47.6,
+      "per_kelas": {
+        "VIP / VVIP": 0,
+        "Kelas 1": 6,
+        "Kelas 2": 8,
+        "Kelas 3": 33,
+        "Intensif": 0,
+        "Isolasi": 2,
+        "Lainnya": 1
       }
     },
     {
       "kode_rs": "3302227",
       "nama_rs": "RS Umum Medika Lestari Banyumas",
       "total_tt": 70,
-      "total_terisi": 39,
-      "bor": 55.7,
+      "total_terisi": 41,
+      "bor": 58.6,
       "per_kelas": {
         "VIP / VVIP": 2,
         "Kelas 1": 5,
         "Kelas 2": 7,
-        "Kelas 3": 22,
+        "Kelas 3": 24,
         "Intensif": 1,
         "Isolasi": 2,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302165",
+      "nama_rs": "RS Umum Ananda Purwokerto",
+      "total_tt": 88,
+      "total_terisi": 38,
+      "bor": 43.2,
+      "per_kelas": {
+        "VIP / VVIP": 4,
+        "Kelas 1": 9,
+        "Kelas 2": 8,
+        "Kelas 3": 11,
+        "Intensif": 2,
+        "Isolasi": 4,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302041",
+      "nama_rs": "RS Umum ST. Elisabeth Purwokerto",
+      "total_tt": 108,
+      "total_terisi": 34,
+      "bor": 31.5,
+      "per_kelas": {
+        "VIP / VVIP": 5,
+        "Kelas 1": 4,
+        "Kelas 2": 9,
+        "Kelas 3": 13,
+        "Intensif": 0,
+        "Isolasi": 3,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302154",
+      "nama_rs": "RS Umum Bunda",
+      "total_tt": 59,
+      "total_terisi": 23,
+      "bor": 39.0,
+      "per_kelas": {
+        "VIP / VVIP": 0,
+        "Kelas 1": 9,
+        "Kelas 2": 5,
+        "Kelas 3": 8,
+        "Intensif": 1,
+        "Isolasi": 0,
         "Lainnya": 0
       }
     },
@@ -53,8 +165,24 @@
         "Kelas 1": 0,
         "Kelas 2": 0,
         "Kelas 3": 0,
-        "Intensif": 3,
-        "Isolasi": 1,
+        "Intensif": 2,
+        "Isolasi": 2,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302248",
+      "nama_rs": "RS Khusus Mata Purwokerto",
+      "total_tt": 15,
+      "total_terisi": 0,
+      "bor": 0.0,
+      "per_kelas": {
+        "VIP / VVIP": 0,
+        "Kelas 1": 0,
+        "Kelas 2": 0,
+        "Kelas 3": 0,
+        "Intensif": 0,
+        "Isolasi": 0,
         "Lainnya": 0
       }
     }
