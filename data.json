@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 00:52 WIB",
+  "updated_at": "02 Jan 2027, 06:06 WIB",
   "kelas_list": [
     "VIP / VVIP",
     "Kelas 1",
@@ -10,6 +10,70 @@
     "Lainnya"
   ],
   "hospitals": [
+    {
+      "kode_rs": "3302015",
+      "nama_rs": "RS umum Daerah Banyumas",
+      "total_tt": 371,
+      "total_terisi": 189,
+      "bor": 50.9,
+      "per_kelas": {
+        "VIP / VVIP": 4,
+        "Kelas 1": 16,
+        "Kelas 2": 21,
+        "Kelas 3": 108,
+        "Intensif": 29,
+        "Isolasi": 11,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302232",
+      "nama_rs": "RS Hermina Purwokerto",
+      "total_tt": 152,
+      "total_terisi": 93,
+      "bor": 61.2,
+      "per_kelas": {
+        "VIP / VVIP": 6,
+        "Kelas 1": 17,
+        "Kelas 2": 20,
+        "Kelas 3": 26,
+        "Intensif": 22,
+        "Isolasi": 2,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302227",
+      "nama_rs": "RS Umum Medika Lestari Banyumas",
+      "total_tt": 70,
+      "total_terisi": 33,
+      "bor": 47.1,
+      "per_kelas": {
+        "VIP / VVIP": 0,
+        "Kelas 1": 4,
+        "Kelas 2": 5,
+        "Kelas 3": 21,
+        "Intensif": 1,
+        "Isolasi": 2,
+        "Lainnya": 0
+      }
+    },
+    {
+      "kode_rs": "3302132",
+      "nama_rs": "RS Umum Islam Purwokerto",
+      "total_tt": 70,
+      "total_terisi": 28,
+      "bor": 40.0,
+      "per_kelas": {
+        "VIP / VVIP": 1,
+        "Kelas 1": 6,
+        "Kelas 2": 5,
+        "Kelas 3": 10,
+        "Intensif": 1,
+        "Isolasi": 1,
+        "Lainnya": 4
+      }
+    },
     {
       "kode_rs": "3302121",
       "nama_rs": "RS Umum PKU Muhammadiyah Amanah Sumpiuh",
