@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 16:32 WIB",
+  "updated_at": "02 Jan 2027, 00:52 WIB",
   "kelas_list": [
     "VIP / VVIP",
     "Kelas 1",
@@ -11,146 +11,18 @@
   ],
   "hospitals": [
     {
-      "kode_rs": "3302015",
-      "nama_rs": "RS umum Daerah Banyumas",
-      "total_tt": 371,
-      "total_terisi": 166,
-      "bor": 44.7,
-      "per_kelas": {
-        "VIP / VVIP": 3,
-        "Kelas 1": 10,
-        "Kelas 2": 22,
-        "Kelas 3": 94,
-        "Intensif": 27,
-        "Isolasi": 10,
-        "Lainnya": 0
-      }
-    },
-    {
-      "kode_rs": "3302232",
-      "nama_rs": "RS Hermina Purwokerto",
-      "total_tt": 152,
-      "total_terisi": 100,
-      "bor": 65.8,
-      "per_kelas": {
-        "VIP / VVIP": 8,
-        "Kelas 1": 21,
-        "Kelas 2": 20,
-        "Kelas 3": 27,
-        "Intensif": 22,
-        "Isolasi": 2,
-        "Lainnya": 0
-      }
-    },
-    {
-      "kode_rs": "3302227",
-      "nama_rs": "RS Umum Medika Lestari Banyumas",
-      "total_tt": 70,
-      "total_terisi": 42,
-      "bor": 60.0,
-      "per_kelas": {
-        "VIP / VVIP": 0,
-        "Kelas 1": 4,
-        "Kelas 2": 10,
-        "Kelas 3": 25,
-        "Intensif": 1,
-        "Isolasi": 2,
-        "Lainnya": 0
-      }
-    },
-    {
-      "kode_rs": "3302052",
-      "nama_rs": "RS Khusus Orthopaedi Purwokerto",
-      "total_tt": 38,
-      "total_terisi": 35,
-      "bor": 92.1,
-      "per_kelas": {
-        "VIP / VVIP": 6,
-        "Kelas 1": 4,
-        "Kelas 2": 6,
-        "Kelas 3": 14,
-        "Intensif": 1,
-        "Isolasi": 4,
-        "Lainnya": 0
-      }
-    },
-    {
-      "kode_rs": "3302132",
-      "nama_rs": "RS Umum Islam Purwokerto",
-      "total_tt": 77,
-      "total_terisi": 35,
-      "bor": 45.5,
-      "per_kelas": {
-        "VIP / VVIP": 0,
-        "Kelas 1": 4,
-        "Kelas 2": 8,
-        "Kelas 3": 16,
-        "Intensif": 2,
-        "Isolasi": 1,
-        "Lainnya": 4
-      }
-    },
-    {
-      "kode_rs": "3302041",
-      "nama_rs": "RS Umum ST. Elisabeth Purwokerto",
-      "total_tt": 107,
-      "total_terisi": 29,
-      "bor": 27.1,
-      "per_kelas": {
-        "VIP / VVIP": 3,
-        "Kelas 1": 2,
-        "Kelas 2": 10,
-        "Kelas 3": 12,
-        "Intensif": 0,
-        "Isolasi": 2,
-        "Lainnya": 0
-      }
-    },
-    {
-      "kode_rs": "3302165",
-      "nama_rs": "RS Umum Ananda Purwokerto",
-      "total_tt": 88,
-      "total_terisi": 27,
-      "bor": 30.7,
-      "per_kelas": {
-        "VIP / VVIP": 5,
-        "Kelas 1": 6,
-        "Kelas 2": 6,
-        "Kelas 3": 5,
-        "Intensif": 2,
-        "Isolasi": 3,
-        "Lainnya": 0
-      }
-    },
-    {
       "kode_rs": "3302121",
       "nama_rs": "RS Umum PKU Muhammadiyah Amanah Sumpiuh",
       "total_tt": 38,
-      "total_terisi": 10,
-      "bor": 26.3,
+      "total_terisi": 12,
+      "bor": 31.6,
       "per_kelas": {
         "VIP / VVIP": 2,
         "Kelas 1": 0,
         "Kelas 2": 0,
         "Kelas 3": 0,
-        "Intensif": 4,
-        "Isolasi": 4,
-        "Lainnya": 0
-      }
-    },
-    {
-      "kode_rs": "3302225",
-      "nama_rs": "RS Khusus Bedah Mitra Ariva",
-      "total_tt": 26,
-      "total_terisi": 9,
-      "bor": 34.6,
-      "per_kelas": {
-        "VIP / VVIP": 0,
-        "Kelas 1": 2,
-        "Kelas 2": 2,
-        "Kelas 3": 5,
-        "Intensif": 0,
-        "Isolasi": 0,
+        "Intensif": 5,
+        "Isolasi": 5,
         "Lainnya": 0
       }
     }
